@@ -1,7 +1,7 @@
 # Leaflet-node
 
 [![npm version](https://img.shields.io/npm/v/leaflet-node.svg)](https://www.npmjs.com/package/leaflet-node)
-[![CI](https://github.com/jburnhams/leaflet-node/actions/workflows/node.js.yml/badge.svg)](https://github.com/jburnhams/leaflet-node/actions/workflows/node.js.yml)
+[![CI](https://github.com/jburnhams/leaflet-node/actions/workflows/ci.yml/badge.svg)](https://github.com/jburnhams/leaflet-node/actions/workflows/ci.yml)
 [![Node.js Version](https://img.shields.io/badge/node-%3E%3D22-brightgreen.svg)](https://nodejs.org)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 

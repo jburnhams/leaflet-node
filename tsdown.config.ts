@@ -29,7 +29,7 @@ export default defineConfig({
   entry: ENTRY_NAMES.map((name) => `src/${name}.ts`),
   format: ['cjs', 'esm'],
   platform: 'node',
-  target: 'node22',
+  target: 'node26',
   dts: true,
   sourcemap: true,
   clean: true,

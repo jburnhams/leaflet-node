@@ -23,9 +23,10 @@ jobs:
         with:
           node-version: 26.x
           cache: npm
-      - run: npm ci
+      - id: setup
+        run: npm ci
       - run: npm run lint
       - run: npm run typecheck
       - run: npm run test:coverage
-      - if: ${{ !cancelled() }}
+      - if: ${{ !cancelled() && steps.setup.outcome == 'success' }}
         run: npm run test:docs

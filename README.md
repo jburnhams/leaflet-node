@@ -12,7 +12,7 @@ Reuse the same map setup for server-side image generation, automated tests, and 
 
 ### Requirements
 
-- Node.js 22.22+, 24.15+ or 26+ (the same range as [jsdom](https://github.com/jsdom/jsdom))
+- Node.js 26+
 - Linux users need glibc >= 2.18 for the bundled [`@napi-rs/canvas`](https://github.com/Brooooooklyn/canvas)
 - Peer dependency: [`leaflet`](https://www.npmjs.com/package/leaflet) ^1.9.0
 

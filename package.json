@@ -1,6 +1,6 @@
 {
   "name": "leaflet-node",
-  "version": "4.0.1",
+  "version": "5.0.0",
   "description": "Leaflet for Node.js - Run Leaflet maps in headless Node environments with full TypeScript support",
   "keywords": [
     "leaflet",

@@ -26,6 +26,9 @@ jobs:
       - run: npm ci
       - run: npm run lint
       - run: npm run typecheck
-      - run: npm run test:coverage
-      - if: ${{ !cancelled() }}
+      - id: setup
+        run: npm run build
+      # built above, so skip the pretest hook
+      - run: npm run --ignore-scripts test:coverage
+      - if: ${{ !cancelled() && steps.setup.outcome == 'success' }}
         run: npm run test:docs
